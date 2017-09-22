@@ -1,1 +1,0 @@
-# WISP Firmware: Introduction
